@@ -1,6 +1,6 @@
 # 幻 Phantom Search · 探偵
 
-> **Live →** [https://satyam-64136.github.io/erpinfo/](https://satyam-64136.github.io/erpinfo/)
+> **Live →** [https://phantomerp.enigma.qd.je/](https://phantomerp.enigma.qd.je/)
 
 A cinematic, Japanese ink-aesthetic student directory for DIT University. Search any student by **name**, **ERP ID**, or **phone number** — results appear instantly with a polished card UI and a detailed bottom sheet on tap.
 
