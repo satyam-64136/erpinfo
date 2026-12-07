@@ -1,6 +1,8 @@
 # 幻 Phantom Search · 探偵
 
 > **Live →** [https://phantomerp.enigma.qd.je/](https://phantomerp.enigma.qd.je/)
+>
+> **WIFI Page →** [https://phantomerp.enigma.qd.je/](https://phantomerp.enigma.qd.je/wifi)
 
 A cinematic, Japanese ink-aesthetic student directory for DIT University. Search any student by **name**, **ERP ID**, or **phone number** — results appear instantly with a polished card UI and a detailed bottom sheet on tap.
 
